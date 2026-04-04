@@ -38,13 +38,13 @@ nav li {
 }
 
 nav a {
-  color: #191b87;
+  color: #00bcd4;
   text-decoration: none;
   transition: color 0.3s ease, transform 0.3s ease;
 }
 
 nav a:hover {
-  color: #191b87;
+  color: #0097a7;
   transform: translateY(-2px);
 }
 
@@ -64,7 +64,7 @@ h1 {
 /* Job card styling */
 .job-card {
   background-color: #fff;
-  border-left: 5px solid #191b87;
+  border-left: 5px solid #00bcd4;
   padding: 1.5rem;
   margin-bottom: 2rem;
   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
@@ -126,7 +126,7 @@ h1 {
 .job-download {
   display: inline-block;
   margin-top: 1rem;
-  color: #191b87;
+  color: #00bcd4;
   text-decoration: none;
   font-weight: bold;
 }
@@ -138,7 +138,7 @@ h1 {
 /* Education card styling */
 .edu-card {
   background-color: #fff;
-  border-left: 5px solid #191b87;
+  border-left: 5px solid #00bcd4;
   padding: 1.5rem;
   margin-bottom: 2rem;
   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
@@ -199,7 +199,7 @@ h1 {
 .edu-download {
   display: inline-block;
   margin-top: 1rem;
-  color: #191b87;
+  color: #00bcd4;
   text-decoration: none;
   font-weight: bold;
 }
@@ -213,10 +213,13 @@ h1 {
   position: relative;
   margin-left: 1rem;
   padding-left: 2rem;
-  border-left: 3px solid #6A6CCF;
+  border-left: 3px solid #4caf50;
 }
 
-/* HOME PAGE STYLES */
+/* ─────────────────────────────── */
+/* HOME PAGE STYLES — NEW ADDITIONS */
+/* ─────────────────────────────── */
+
 .summary {
   font-size: 1.1rem;
   margin: 1rem 0 2rem;
@@ -228,10 +231,8 @@ section {
   margin-bottom: 3rem;
 }
 
-/* Skill-box with second highlight color */
 .skill-box {
-  flex: 1 1 250px;
-  background: #6A6CCF; /* second highlight color */
+  background: #e0e0e0;
   padding: 1rem;
   margin-bottom: 1rem;
   border-radius: 8px;
@@ -239,7 +240,7 @@ section {
 
 .skill-box h3 {
   margin-top: 0;
-  color: #fff;
+  color: #333;
 }
 
 .skill-box ul {
@@ -248,12 +249,11 @@ section {
 
 .skill-box li {
   margin-bottom: 0.5rem;
-  color: #fff;
 }
 
 blockquote {
   background: #fff;
-  border-left: 4px solid #191b87;
+  border-left: 4px solid #00bcd4;
   padding: 1rem;
   margin: 1rem 0;
   font-style: italic;
@@ -277,7 +277,7 @@ cite {
 }
 
 #contact a {
-  color: #191b87;
+  color: #00bcd4;
   text-decoration: none;
 }
 
@@ -290,6 +290,13 @@ cite {
   flex-wrap: wrap;
   gap: 1rem;
   justify-content: space-between;
+}
+
+.skill-box {
+  flex: 1 1 250px;
+  background: #e0e0e0;
+  padding: 1rem;
+  border-radius: 8px;
 }
 
 .job-content {
@@ -305,21 +312,20 @@ cite {
   flex: 1 1 30%;
 }
 
-/* Testimonial-box */
 .testimonial-box {
-  background-color: #D9DAF2;
-  border-left: 4px solid #191b87;
-  padding: 1rem 1.5rem;
+  background-color: #e6f2ff;
+  border-left: 4px solid #3399ff;
+  padding: 1rem;
   border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
   font-style: italic;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   position: relative;
 }
 
 .testimonial-box::before {
   content: "“";
   font-size: 2rem;
-  color: #191b87;
+  color: #3399ff;
   position: absolute;
   top: -10px;
   left: 10px;
@@ -328,7 +334,7 @@ cite {
 .testimonial-box::after {
   content: "”";
   font-size: 2rem;
-  color: #191b87;
+  color: #3399ff;
   position: absolute;
   bottom: -10px;
   right: 10px;
@@ -345,12 +351,12 @@ cite {
   display: block;
   margin-top: 0.5rem;
   font-size: 0.9rem;
-  color: #191b87;
+  color: #3399ff;
   text-decoration: underline;
 }
 
 .contact-box {
-  background-color: #D9DAF2;
+  background-color: #e0f7fa; /* lighter blue accent */
   padding: 2rem;
   border-radius: 8px;
   display: flex;
@@ -397,7 +403,7 @@ cite {
 }
 
 .contact-right a {
-  color: #191b87;
+  color: #00bcd4;
   text-decoration: none;
 }
 
@@ -406,7 +412,7 @@ cite {
 }
 
 .summary-box {
-  background-color: #D9DAF2;
+  background-color: #e0f7fa; /* light blue accent */
   padding: 2rem;
   border-radius: 8px;
   margin-bottom: 3rem;
@@ -434,4 +440,106 @@ cite {
 
 .testimonial-inline {
   margin-top: 1.5rem;
+}
+
+.testimonial-box {
+  background-color: #e0f7fa; /* lighter blue accent */
+  border-left: 4px solid #00bcd4;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  font-style: italic;
+  position: relative;
+}
+
+.testimonial-box::before {
+  content: "“";
+  font-size: 2rem;
+  color: #00bcd4;
+  position: absolute;
+  top: -10px;
+  left: 10px;
+}
+
+.testimonial-box::after {
+  content: "”";
+  font-size: 2rem;
+  color: #00bcd4;
+  position: absolute;
+  bottom: -10px;
+  right: 10px;
+}
+
+.testimonial-author {
+  display: block;
+  margin-top: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.testimonial-link {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #00bcd4;
+  text-decoration: underline;
+}
+/* PROJECT PAGE STYLES */
+.project-card {
+  background-color: #fff;
+  border-left: 5px solid #00bcd4;
+  padding: 1.5rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.project-image {
+  flex: 1 1 40%;
+}
+
+.project-info {
+  flex: 1 1 50%;
+}
+
+.project-title {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.project-description {
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #00bcd4;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
+
+
+/* Mobile stacking */
+@media (max-width: 768px) {
+  .project-card {
+    flex-direction: column;
+  }
 }
