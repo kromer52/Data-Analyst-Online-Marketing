@@ -38,13 +38,13 @@ nav li {
 }
 
 nav a {
-  color: #00bcd4;
+  color: #3A4A6A;
   text-decoration: none;
   transition: color 0.3s ease, transform 0.3s ease;
 }
 
 nav a:hover {
-  color: #0097a7;
+  color: #DCE3EE;
   transform: translateY(-2px);
 }
 
@@ -64,7 +64,7 @@ h1 {
 /* Job card styling */
 .job-card {
   background-color: #fff;
-  border-left: 5px solid #00bcd4;
+  border-left: 5px solid #3A4A6A;
   padding: 1.5rem;
   margin-bottom: 2rem;
   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
@@ -126,7 +126,7 @@ h1 {
 .job-download {
   display: inline-block;
   margin-top: 1rem;
-  color: #00bcd4;
+  color: #3A4A6A;
   text-decoration: none;
   font-weight: bold;
 }
@@ -138,7 +138,7 @@ h1 {
 /* Education card styling */
 .edu-card {
   background-color: #fff;
-  border-left: 5px solid #00bcd4;
+  border-left: 5px solid #3A4A6A;
   padding: 1.5rem;
   margin-bottom: 2rem;
   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
@@ -199,7 +199,7 @@ h1 {
 .edu-download {
   display: inline-block;
   margin-top: 1rem;
-  color: #00bcd4;
+  color: #3A4A6A;
   text-decoration: none;
   font-weight: bold;
 }
@@ -253,7 +253,7 @@ section {
 
 blockquote {
   background: #fff;
-  border-left: 4px solid #00bcd4;
+  border-left: 4px solid #3A4A6A;
   padding: 1rem;
   margin: 1rem 0;
   font-style: italic;
@@ -277,7 +277,7 @@ cite {
 }
 
 #contact a {
-  color: #00bcd4;
+  color: #3A4A6A;
   text-decoration: none;
 }
 
@@ -313,8 +313,8 @@ cite {
 }
 
 .testimonial-box {
-  background-color: #e6f2ff;
-  border-left: 4px solid #3399ff;
+  background-color: #d0e3fc;
+  border-left: 4px solid #DCE3EE;
   padding: 1rem;
   border-radius: 8px;
   font-style: italic;
@@ -325,7 +325,7 @@ cite {
 .testimonial-box::before {
   content: "“";
   font-size: 2rem;
-  color: #3399ff;
+  color: #DCE3EE;
   position: absolute;
   top: -10px;
   left: 10px;
@@ -334,7 +334,7 @@ cite {
 .testimonial-box::after {
   content: "”";
   font-size: 2rem;
-  color: #3399ff;
+  color: #DCE3EE;
   position: absolute;
   bottom: -10px;
   right: 10px;
@@ -351,7 +351,7 @@ cite {
   display: block;
   margin-top: 0.5rem;
   font-size: 0.9rem;
-  color: #3399ff;
+  color: #DCE3EE;
   text-decoration: underline;
 }
 
@@ -403,7 +403,7 @@ cite {
 }
 
 .contact-right a {
-  color: #00bcd4;
+  color: #3A4A6A;
   text-decoration: none;
 }
 
@@ -444,7 +444,7 @@ cite {
 
 .testimonial-box {
   background-color: #e0f7fa; /* lighter blue accent */
-  border-left: 4px solid #00bcd4;
+  border-left: 4px solid #3A4A6A;
   padding: 1rem 1.5rem;
   border-radius: 8px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
@@ -455,7 +455,7 @@ cite {
 .testimonial-box::before {
   content: "“";
   font-size: 2rem;
-  color: #00bcd4;
+  color: #3A4A6A;
   position: absolute;
   top: -10px;
   left: 10px;
@@ -464,7 +464,7 @@ cite {
 .testimonial-box::after {
   content: "”";
   font-size: 2rem;
-  color: #00bcd4;
+  color: #3A4A6A;
   position: absolute;
   bottom: -10px;
   right: 10px;
@@ -481,13 +481,13 @@ cite {
   display: block;
   margin-top: 0.5rem;
   font-size: 0.9rem;
-  color: #00bcd4;
+  color: #3A4A6A;
   text-decoration: underline;
 }
 /* PROJECT PAGE STYLES */
 .project-card {
   background-color: #fff;
-  border-left: 5px solid #00bcd4;
+  border-left: 5px solid #3A4A6A;
   padding: 1.5rem;
   margin-bottom: 2.5rem;
   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
@@ -526,7 +526,7 @@ cite {
 .project-link {
   display: inline-block;
   margin-top: 1rem;
-  color: #00bcd4;
+  color: #3A4A6A;
   font-weight: bold;
   text-decoration: none;
 }
