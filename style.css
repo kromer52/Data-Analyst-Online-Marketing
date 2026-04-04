@@ -356,7 +356,7 @@ cite {
 }
 
 .contact-box {
-  background-color: #e0f7fa; /* lighter blue accent */
+  background-color: #EEF2F7; /* lighter blue accent */
   padding: 2rem;
   border-radius: 8px;
   display: flex;
@@ -412,7 +412,7 @@ cite {
 }
 
 .summary-box {
-  background-color: #e0f7fa; /* light blue accent */
+  background-color: #EEF2F7; /* light blue accent */
   padding: 2rem;
   border-radius: 8px;
   margin-bottom: 3rem;
@@ -443,7 +443,7 @@ cite {
 }
 
 .testimonial-box {
-  background-color: #e0f7fa; /* lighter blue accent */
+  background-color: #EEF2F7; /* lighter blue accent */
   border-left: 4px solid #3A4A6A;
   padding: 1rem 1.5rem;
   border-radius: 8px;
